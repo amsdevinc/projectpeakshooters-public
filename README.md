@@ -127,4 +127,4 @@ PeakShooter is an independent project. If you enjoy playing it and want to help 
 
 ## License
 
-Add your chosen license here (e.g., `MIT` or `All Rights Reserved`).
+All Rights Reserved.
