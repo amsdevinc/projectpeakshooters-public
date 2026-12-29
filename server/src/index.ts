@@ -32,6 +32,6 @@ const gameServer = new Server({
 
 gameServer.define("peakshooter", PeakShooterRoom);
 
-httpServer.listen(PORT, "0.0.0.0", () => {
+gameServer.listen(PORT, "0.0.0.0").then(() => {
   console.log(`PeakShooter server listening on http://0.0.0.0:${PORT}`);
 });
