@@ -8,7 +8,16 @@ import { PeakShooterRoom } from "./PeakShooterRoom";
 const PORT = Number(process.env.PORT) || 2567;
 const app = express();
 
-app.use(cors());
+app.use(cors({
+  origin: [
+    "https://amsdevinc.github.io",
+    "http://localhost:8080",
+    "http://127.0.0.1:8080",
+    "http://localhost:3000",
+    "http://localhost:5173"
+  ],
+  credentials: true
+}));
 app.get("/health", (_req, res) => {
   res.status(200).json({ status: "ok", game: "PeakShooter" });
 });
